@@ -1,0 +1,9 @@
+"""
+Genel Özet 
+1-dosya adını al 
+2-dosyayı oku gerekli verileri al ve kümeleri oluştur.
+3-işlemleri yap 
+4-süreleri ölç
+5-hedef jsona yazdır.
+
+"""

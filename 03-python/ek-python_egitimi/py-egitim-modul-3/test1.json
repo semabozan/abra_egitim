@@ -1,0 +1,54 @@
+{
+    "kitaplar": [
+        {
+            "isbn": "0001",
+            "ad": "Kurk Mantolu Madonna",
+            "yazar": "Sabahattin Ali",
+            "toplam_adet": 3,
+            "mevcut_adet": 2,
+            "odunc_adet": 1
+        },
+        {
+            "isbn": "0002",
+            "ad": "Pal Sokagı Cocukları",
+            "yazar": "",
+            "toplam_adet": 0,
+            "mevcut_adet": 0,
+            "odunc_adet": 0
+        },
+        {
+            "isbn": "0003",
+            "ad": "Acımak",
+            "yazar": "",
+            "toplam_adet": 0,
+            "mevcut_adet": 0,
+            "odunc_adet": 0
+        },
+        {
+            "ad": "Donusum",
+            "yazar": "Franz Kafka",
+            "ISBN": "0001",
+            "toplam": "4",
+            "mevcut": "4"
+        }
+    ],
+    "odunc_kayitlari": [
+        {
+            "kitap_isbn": "0001",
+            "kitap_ad": "Kurk Mantolu Madonna",
+            "odunc_alan": "D",
+            "odunc_tarihi": null,
+            "iade_tarihi": null
+        },
+        {
+            "kitap_isbn": "0002",
+            "kitap_ad": "",
+            "odunc_alan": "E"
+        },
+        {
+            "kitap_isbn": "0003",
+            "kitap_ad": "",
+            "odunc_alan": "F"
+        }
+    ]
+}

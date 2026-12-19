@@ -1,0 +1,83 @@
+{
+    "kitaplar": [
+        {
+            "isbn": "0001",
+            "ad": "Kurk Mantolu Madonna",
+            "yazar": "Sabahattin Ali",
+            "toplam_adet": 3,
+            "mevcut": 1,
+            "odunc_adet": 1
+        },
+        {
+            "isbn": "0002",
+            "ad": "Pal Sokagı Cocukları",
+            "yazar": "",
+            "toplam_adet": 0,
+            "mevcut": 0,
+            "odunc_adet": 0
+        },
+        {
+            "isbn": "0003",
+            "ad": "Acımak",
+            "yazar": "Resat Nuri Guntekin",
+            "toplam_adet": 0,
+            "mevcut": 0,
+            "odunc_adet": 0
+        },
+        {
+            "isbn": "0004",
+            "ad": "Donusum",
+            "yazar": "Franz Kafka",
+            "toplam_adet": 4,
+            "mevcut": 9,
+            "odunc_adet": 0
+        }
+    ],
+    "odunc_kayitlari": [
+        {
+            "isbn": "0001",
+            "ad": "Kurk Mantolu Madonna",
+            "kisi": "D",
+            "iade_edildi_mi": false,
+            "sayi": 2
+        },
+        {
+            "isbn": "0002",
+            "ad": "",
+            "kisi": "E",
+            "iade_edildi_mi": false,
+            "sayi": 2
+        },
+        {
+            "isbn": "0003",
+            "ad": "",
+            "kisi": "F",
+            "iade_edildi_mi": false,
+            "sayi": 0
+        },
+        {
+            "isbn": "0001",
+            "kisi": "sema",
+            "iade_edildi_mi": true,
+            "ad": "Kurk Mantolu Madonna"
+        },
+        {
+            "isbn": "0004",
+            "kisi": "sema",
+            "iade_edildi_mi": true,
+            "ad": "Donusum"
+        },
+        {
+            "isbn": "0004",
+            "kisi": "elyasa",
+            "iade_edildi_mi": true,
+            "ad": "Donusum"
+        },
+        {
+            "isbn": "0001",
+            "kisi": "sema",
+            "iade_edildi_mi": false,
+            "ad": "Kurk Mantolu Madonna"
+        }
+    ]
+}
